@@ -1,0 +1,18 @@
+{
+  "name": "Tribalz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Trbz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/tribalz-arm32.so",
+  "file64": "VST/tribalz-arm64.so",
+  "description": "Two-part analog modeling groove synthesizer with a 64-step sequencer for each part: two oscillators with ring modulation, hard sync and decimation, a resonant low-pass filter with a bipolar decay envelope, distortion, and a tempo delay or chorus/flanger per part. Sixteen step keys, 64 patterns, motion sequences for every knob, slides, accents, rolls, chance, step and realtime recording, and a song of patterns. The sequencer follows the MPC's transport or runs by itself.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

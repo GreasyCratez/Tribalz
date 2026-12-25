@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "tribalz",
+  "kind": "instrument",
+  "style": "groovebox",
+  "family": "Synth",
+  "tags": [
+    "analog-modeling",
+    "subtractive",
+    "step-sequencer",
+    "p-locks",
+    "ring-mod",
+    "tempo-sync"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
